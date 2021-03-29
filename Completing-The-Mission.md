@@ -3,35 +3,35 @@ Y/N
 Thank you! Launching CtM.js
 [Cleaned 'em Out]
 
-Magic Hat
-Window
-Free Transform
-SuccPak
+* Magic Hat
+* Window
+* Free Transform
+* SuccPak
 [Triple Threat]
 
-Turret via Jetpack
-Henry's options - Barrel
-Cannon
-Diversion
-Henry's Plan
+* Turret via Jetpack
+* Henry's options - Barrel
+* Cannon
+* Diversion
+* Henry's Plan
 [Valiant Hero 😭]
 
-Trash Ball
-Charles
-Vent
-Cracked Escape Pod
+* Trash Ball
+* Charles
+* Vent
+* Cracked Escape Pod
 [Special BROvert Ops]
 
-Drawing
-Trapeze
-Remote Toppat
-Red Herring
-Swapper
-Horn
+* Drawing
+* Trapeze
+* Remote Toppat
+* Red Herring
+* Swapper
+* Horn
 [Jewel Baron]
 
-Mosquito Mode
-Teleporter
-Open
-Yell
-Grow 'n Shrink
+* Mosquito Mode
+* Teleporter
+* Open
+* Yell
+* Grow 'n Shrink
