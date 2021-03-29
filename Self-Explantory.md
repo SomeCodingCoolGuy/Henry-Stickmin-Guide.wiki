@@ -1,0 +1,30 @@
+* Ending 3 - JUST PLAIN EPIC.
+* CHOICE 1
+* BUSTIN - WRONGENDING
+* SNEAKIN - SUCCESS
+* CHOICE 2
+
+* IS PREFFERED DIRECTION
+* SHRINKRAY - FAIL
+* PICK - SUCCESS
+* LIQUIDIFICATOR - FAIL
+* CHOICE 3 "QTE"
+* PLANE - SUCCESS
+* BOMB - FAIL
+* GUN - FAIL
+* CHOICE 4
+* UP - FAIL
+* LEFT - SUCCESS
+* CHOICE 5
+* ALIEN - FAIL
+* CROWBAR - FAIL
+* GOODBALL - edhehnrvuiru$nriN3H4VU4NUYJVTWadffwafhrehvrhtsiudhvrhnesu
+* MUSHROOM - EPIC PART SUCCESS
+* Meanwhile at Containment Center....
+* Decode 6
+* n % 0 = Fail
+* Tactical Nuke - Fa-
+* Firin This Lazer - LAZERFAIL
+* Robot - Ending
+* MEANWHILE AT MUSEUM...
+* EPIC PART COMPLETED!
