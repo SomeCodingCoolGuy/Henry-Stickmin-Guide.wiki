@@ -1,2 +1,2 @@
-Welcome to the Henry-Stickmin-Guide wiki!
-This is a walkthrough thing!
+# Welcome To The Main Page
+Why not help?
